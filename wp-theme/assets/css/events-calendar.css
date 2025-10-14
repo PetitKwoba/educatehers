@@ -1,0 +1,631 @@
+/**
+ * Custom Events Calendar Styling for EducateHers Kenya
+ * Integrates The Events Calendar plugin with existing design
+ */
+
+/* ==========================================================================
+   Events Calendar Plugin Override Styles
+   ========================================================================== */
+
+/* Override default Events Calendar styles */
+.tribe-events-calendar-list,
+.tribe-events-list,
+.tribe-events-single-event-description {
+    background: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    font-family: inherit !important;
+}
+
+.tribe-events-list-event-title a {
+    color: inherit !important;
+    text-decoration: none !important;
+}
+
+.tribe-events-list-event {
+    background: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Hide default plugin elements we're replacing */
+.tribe-events-list-event-title,
+.tribe-events-list-event-description,
+.tribe-events-event-cost,
+.tribe-events-venue-details,
+.tribe-events-list-widget {
+    display: none !important;
+}
+
+/* ==========================================================================
+   Events Page Header
+   ========================================================================== */
+
+.events-page-header {
+    background: linear-gradient(135deg, var(--primary-orange) 0%, #ff8a50 100%);
+    padding: 6rem 0 4rem;
+    color: white;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.events-page-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="20" cy="20" r="2" fill="rgba(255,255,255,0.1)"/><circle cx="80" cy="40" r="3" fill="rgba(255,255,255,0.1)"/><circle cx="40" cy="80" r="2" fill="rgba(255,255,255,0.1)"/></svg>');
+    animation: float 20s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+}
+
+.events-page-header h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    position: relative;
+    z-index: 1;
+}
+
+.events-page-header p {
+    font-size: 1.2rem;
+    opacity: 0.95;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+    position: relative;
+    z-index: 1;
+}
+
+/* ==========================================================================
+   Events Container & Layout
+   ========================================================================== */
+
+.events-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+}
+
+.events-section {
+    margin-bottom: 4rem;
+}
+
+.events-section h2 {
+    font-size: 2.5rem;
+    color: var(--text-dark);
+    margin-bottom: 2rem;
+    text-align: center;
+    position: relative;
+}
+
+.events-section h2::after {
+    content: '';
+    display: block;
+    width: 100px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary-orange), var(--primary-blue));
+    margin: 1rem auto;
+    border-radius: 2px;
+}
+
+/* ==========================================================================
+   Event Filters
+   ========================================================================== */
+
+.event-filters {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background: white;
+    border: 2px solid var(--primary-orange);
+    color: var(--primary-orange);
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    font-size: 0.95rem;
+    font-family: inherit;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--primary-orange);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(255, 107, 53, 0.3);
+}
+
+/* ==========================================================================
+   Events Grid & Cards
+   ========================================================================== */
+
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.no-events {
+    text-align: center;
+    padding: 3rem;
+    color: var(--text-light);
+    font-style: italic;
+}
+
+/* Event Cards */
+.event-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    position: relative;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.event-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Event Image Container */
+.event-image {
+    position: relative;
+    height: 220px;
+    overflow: hidden;
+    background: linear-gradient(45deg, #f8f9fa, #e9ecef);
+}
+
+.event-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.event-card:hover .event-image img {
+    transform: scale(1.08);
+}
+
+/* Event Date Badge */
+.event-date-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: rgba(255, 107, 53, 0.95);
+    color: white;
+    padding: 0.6rem 1rem;
+    border-radius: 12px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 15px rgba(255, 107, 53, 0.3);
+    z-index: 2;
+}
+
+.event-date-badge .date {
+    display: block;
+    font-weight: 700;
+    font-size: 0.9rem;
+    line-height: 1.2;
+}
+
+.event-date-badge .time {
+    display: block;
+    font-size: 0.75rem;
+    opacity: 0.9;
+    margin-top: 2px;
+}
+
+/* Event Category Badge */
+.event-category-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: rgba(0, 188, 212, 0.9);
+    color: white;
+    padding: 0.4rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    backdrop-filter: blur(10px);
+    z-index: 2;
+}
+
+/* Category-specific colors */
+.event-card.category-workshops .event-category-badge {
+    background: rgba(255, 107, 53, 0.9);
+}
+
+.event-card.category-ceremonies .event-category-badge {
+    background: rgba(0, 188, 212, 0.9);
+}
+
+.event-card.category-training .event-category-badge {
+    background: rgba(76, 175, 80, 0.9);
+}
+
+.event-card.category-community .event-category-badge {
+    background: rgba(255, 152, 0, 0.9);
+}
+
+/* Past Event Styling */
+.event-card.past {
+    opacity: 0.85;
+}
+
+.event-card.past .event-date-badge {
+    background: rgba(102, 102, 102, 0.9);
+}
+
+.event-card.past .event-image::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.1);
+}
+
+/* ==========================================================================
+   Event Content
+   ========================================================================== */
+
+.event-content {
+    padding: 1.8rem;
+}
+
+.event-content h3 {
+    font-size: 1.35rem;
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+    line-height: 1.4;
+    font-weight: 600;
+}
+
+.event-content h3 a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.event-content h3 a:hover {
+    color: var(--primary-orange);
+}
+
+/* Event Meta Information */
+.event-meta {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 1.2rem;
+    font-size: 0.9rem;
+    color: var(--text-light);
+}
+
+.event-location,
+.event-type {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.event-location i,
+.event-type i {
+    color: var(--primary-orange);
+    font-size: 0.9rem;
+}
+
+/* Event Description */
+.event-content p {
+    color: var(--text-light);
+    line-height: 1.6;
+    margin-bottom: 1.8rem;
+    font-size: 0.95rem;
+}
+
+/* ==========================================================================
+   Event Action Buttons
+   ========================================================================== */
+
+.event-register-btn,
+.event-view-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--primary-orange), #ff8a50);
+    color: white;
+    padding: 0.9rem 2rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    position: relative;
+    overflow: hidden;
+}
+
+.event-view-btn {
+    background: linear-gradient(135deg, #6c757d, #495057);
+}
+
+.event-register-btn::before,
+.event-view-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+.event-register-btn:hover::before,
+.event-view-btn:hover::before {
+    left: 100%;
+}
+
+.event-register-btn:hover,
+.event-view-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    color: white;
+    text-decoration: none;
+}
+
+/* ==========================================================================
+   Event Statistics Section
+   ========================================================================== */
+
+.event-stats {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    padding: 4rem 0;
+    margin: 4rem 0;
+    border-radius: 20px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 2rem 1.5rem;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.stat-item:hover {
+    transform: translateY(-5px);
+}
+
+.stat-number {
+    display: block;
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: var(--primary-orange);
+    margin-bottom: 0.5rem;
+    line-height: 1;
+}
+
+.stat-label {
+    color: var(--text-light);
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+/* ==========================================================================
+   Events CTA Section
+   ========================================================================== */
+
+.events-cta {
+    background: linear-gradient(135deg, var(--primary-blue) 0%, #0097a7 100%);
+    padding: 4rem 2rem;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    margin-top: 4rem;
+}
+
+.cta-content h3 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.cta-content p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    margin-bottom: 2rem;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cta-content .btn-primary {
+    background: white;
+    color: var(--primary-blue);
+    padding: 1rem 2.5rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.cta-content .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    color: var(--primary-blue);
+    text-decoration: none;
+}
+
+/* ==========================================================================
+   Single Event Page Styling
+   ========================================================================== */
+
+.single-tribe_events .event-single-header {
+    background: linear-gradient(135deg, var(--primary-orange) 0%, #ff8a50 100%);
+    color: white;
+    padding: 4rem 0 2rem;
+    text-align: center;
+}
+
+.single-tribe_events .event-single-header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.single-tribe_events .event-details {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+}
+
+.single-tribe_events .event-meta-details {
+    background: #f8f9fa;
+    padding: 2rem;
+    border-radius: 15px;
+    margin: 2rem 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.single-tribe_events .meta-item {
+    text-align: center;
+}
+
+.single-tribe_events .meta-item i {
+    color: var(--primary-orange);
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+/* ==========================================================================
+   Responsive Design
+   ========================================================================== */
+
+@media (max-width: 768px) {
+    .events-page-header {
+        padding: 4rem 0 3rem;
+    }
+    
+    .events-page-header h1 {
+        font-size: 2.5rem;
+    }
+    
+    .events-container {
+        padding: 3rem 1rem;
+    }
+    
+    .events-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .event-filters {
+        gap: 0.5rem;
+    }
+    
+    .filter-btn {
+        padding: 0.6rem 1rem;
+        font-size: 0.85rem;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+    
+    .stat-item {
+        padding: 1.5rem 1rem;
+    }
+    
+    .stat-number {
+        font-size: 2.2rem;
+    }
+    
+    .events-cta {
+        padding: 3rem 1.5rem;
+    }
+    
+    .cta-content h3 {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .events-page-header h1 {
+        font-size: 2rem;
+    }
+    
+    .events-section h2 {
+        font-size: 2rem;
+    }
+    
+    .event-content {
+        padding: 1.5rem;
+    }
+    
+    .event-meta {
+        flex-direction: column;
+        gap: 0.8rem;
+        align-items: flex-start;
+    }
+    
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .event-date-badge {
+        padding: 0.5rem 0.8rem;
+    }
+    
+    .event-register-btn,
+    .event-view-btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* ==========================================================================
+   CSS Variables for Consistency
+   ========================================================================== */
+
+:root {
+    --primary-orange: #ff6b35;
+    --primary-blue: #00bcd4;
+    --text-dark: #2d3748;
+    --text-light: #718096;
+    --background-light: #f8f9fa;
+}

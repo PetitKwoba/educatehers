@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+    <!-- Homepage -->
+    <url>
+        <loc>https://educateherskenya.net/</loc>
+        <lastmod>2025-10-09</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+        <image:image>
+            <image:loc>https://educateherskenya.net/assets/images/kenyan-girls-education.jpg</image:loc>
+            <image:title>Kenyan girls studying in classroom - EducateHers Kenya</image:title>
+            <image:caption>Girls empowered through education in Kenya</image:caption>
+        </image:image>
+    </url>
+
+    <!-- About Page -->
+    <url>
+        <loc>https://educateherskenya.net/about.html</loc>
+        <lastmod>2025-10-09</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+            <image:loc>https://educateherskenya.net/assets/images/about-us.jpg</image:loc>
+            <image:title>About EducateHers Kenya organization</image:title>
+            <image:caption>Our mission to empower girls through education</image:caption>
+        </image:image>
+    </url>
+
+    <!-- Programs Page -->
+    <url>
+        <loc>https://educateherskenya.net/programs.html</loc>
+        <lastmod>2025-10-09</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Events Page -->
+    <url>
+        <loc>https://educateherskenya.net/events.html</loc>
+        <lastmod>2025-10-09</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+        <image:image>
+            <image:loc>https://educateherskenya.net/assets/images/events/digital-skills-workshop.jpg</image:loc>
+            <image:title>EducateHers Kenya events and workshops</image:title>
+            <image:caption>Educational events empowering girls in Kenya</image:caption>
+        </image:image>
+    </url>
+
+    <!-- Impact Page -->
+    <url>
+        <loc>https://educateherskenya.net/impact.html</loc>
+        <lastmod>2025-10-09</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- Contact Page -->
+    <url>
+        <loc>https://educateherskenya.net/contact.html</loc>
+        <lastmod>2025-10-09</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+
+    <!-- Donate Page -->
+    <url>
+        <loc>https://educateherskenya.net/donate.html</loc>
+        <lastmod>2025-10-09</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Volunteer Page -->
+    <url>
+        <loc>https://educateherskenya.net/volunteer.html</loc>
+        <lastmod>2025-10-09</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.5</priority>
+    </url>
+
+    <!-- Partner Page -->
+    <url>
+        <loc>https://educateherskenya.net/partner.html</loc>
+        <lastmod>2025-10-09</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.5</priority>
+    </url>
+
+    <!-- Privacy Policy -->
+    <url>
+        <loc>https://educateherskenya.net/privacy.html</loc>
+        <lastmod>2025-10-09</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.3</priority>
+    </url>
+
+    <!-- Terms of Service -->
+    <url>
+        <loc>https://educateherskenya.net/terms.html</loc>
+        <lastmod>2025-10-09</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.3</priority>
+    </url>
+
+    <!-- Blog/News Pages (if added) -->
+    <url>
+        <loc>https://educateherskenya.net/news.html</loc>
+        <lastmod>2025-10-09</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.6</priority>
+    </url>
+
+    <!-- Individual Program Pages -->
+    <url>
+        <loc>https://educateherskenya.net/programs/education-scholarships.html</loc>
+        <lastmod>2025-10-09</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://educateherskenya.net/programs/mentorship.html</loc>
+        <lastmod>2025-10-09</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://educateherskenya.net/programs/digital-literacy.html</loc>
+        <lastmod>2025-10-09</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://educateherskenya.net/programs/safe-learning-spaces.html</loc>
+        <lastmod>2025-10-09</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+</urlset>

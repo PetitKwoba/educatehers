@@ -1,0 +1,11 @@
+<!-- This is a placeholder for the PNG logo -->
+<!-- The actual PNG file should be created from the SVG or the original logo image -->
+<!-- For now, using the SVG as the main logo file -->
+
+<!-- Logo specifications based on provided image:
+- Orange figures representing empowerment rising upward
+- Blue wireframe globe symbolizing global impact
+- "EDUCATE" in blue/teal (#00bcd4)
+- "HERS" in orange (#ff6b35)
+- Clean, professional design suitable for navbar
+-->

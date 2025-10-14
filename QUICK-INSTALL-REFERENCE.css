@@ -1,0 +1,152 @@
+/*
+ * GiveWP Installation Quick Reference
+ * EducateHers Kenya - WordPress Admin Instructions
+ * Date: October 9, 2025
+ */
+
+/* ============================================
+   QUICK INSTALLATION STEPS
+   ============================================ */
+
+/* Step 1: WordPress Admin Installation */
+/* 
+   1. Login to WordPress: https://yourdomain.com/wp-admin
+   2. Go to: Plugins → Add New
+   3. Search: "GiveWP"
+   4. Install & Activate
+*/
+
+/* Step 2: Basic Setup */
+/*
+   1. Go to: Donations → Settings
+   2. Organization: EducateHers Kenya
+   3. Currency: USD
+   4. Country: Kenya
+*/
+
+/* Step 3: Stripe Configuration */
+/*
+   1. Sign up: https://stripe.com
+   2. Get API Keys: Dashboard → Developers → API Keys
+   3. WordPress: Donations → Settings → Payment Gateways → Stripe
+   4. Add Test Keys (start with test mode)
+*/
+
+/* Step 4: Create First Form */
+/*
+   1. Go to: Donations → All Forms → Add New
+   2. Title: "Support Girls' Education in Kenya"
+   3. Add donation levels: $25, $50, $100, $250, $500, Custom
+   4. Publish form
+*/
+
+/* Step 5: Integration */
+/*
+   Method 1: Shortcode in WordPress page
+   [give_form id="1"]
+   
+   Method 2: Replace HTML section with PHP
+   <?php echo give_form(1); ?>
+   
+   Method 3: Widget/Block in page builder
+   Add GiveWP Donation Form block
+*/
+
+/* ============================================
+   STRIPE TEST CARDS
+   ============================================ */
+
+/* Success Card: 4242424242424242
+   Declined Card: 4000000000000002
+   CVV: Any 3 digits
+   Expiry: Any future date
+   ZIP: Any 5 digits */
+
+/* ============================================
+   TROUBLESHOOTING
+   ============================================ */
+
+/* Plugin won't install:
+   - Check WordPress version (need 5.0+)
+   - Try manual upload method
+   - Contact hosting provider */
+
+/* Payments not working:
+   - Verify SSL certificate
+   - Check Stripe API keys
+   - Ensure test mode enabled */
+
+/* Form not showing:
+   - Check form ID in shortcode
+   - Verify form is published
+   - Clear cache */
+
+/* ============================================
+   IMPORTANT URLS TO BOOKMARK
+   ============================================ */
+
+/* WordPress Admin: https://yourdomain.com/wp-admin
+   Stripe Dashboard: https://dashboard.stripe.com
+   GiveWP Docs: https://givewp.com/documentation/
+   Form Settings: Dashboard → Donations → Settings */
+
+/* ============================================
+   NEXT STEPS AFTER INSTALLATION
+   ============================================ */
+
+/* 1. Test donation with $1 using test card
+   2. Verify email receipt arrives
+   3. Check donation appears in Donations → All Donations
+   4. Switch to live Stripe keys when ready
+   5. Test with real small donation
+   6. Launch donation campaign */
+
+/* ============================================
+   FORM INTEGRATION OPTIONS
+   ============================================ */
+
+/* Option A: Replace current donate.html with WordPress page
+   1. Create new page in WordPress
+   2. Add GiveWP form shortcode
+   3. Update navigation links to point to new page */
+
+/* Option B: Integrate into existing page template  
+   1. Edit wp-theme/page-donate.php
+   2. Add <?php echo give_form(1); ?> where needed
+   3. Keep existing design around form */
+
+/* Option C: Iframe integration (if staying with HTML)
+   <iframe src="https://yourdomain.com/donation-form/" 
+           width="100%" height="800" frameborder="0">
+   </iframe> */
+
+/* ============================================
+   DONATION LEVELS SUGGESTION
+   ============================================ */
+
+/* $25 - School supplies for one girl (1 month)
+   $50 - Digital literacy training for one girl
+   $100 - Full month mentorship program  
+   $250 - Safe learning space support
+   $500 - Full semester scholarship
+   $1000 - Classroom support (1 month)
+   Custom Amount - Let donors choose */
+
+/* ============================================
+   EMAIL CONFIGURATION
+   ============================================ */
+
+/* After installation, configure:
+   1. Donations → Settings → Emails
+   2. Customize donation receipt
+   3. Test email delivery
+   4. Add organization logo/branding */
+
+/* ============================================
+   PAYMENT GATEWAY PRIORITIES
+   ============================================ */
+
+/* Priority 1: Stripe (easiest, most reliable)
+   Priority 2: PayPal (for users without cards)
+   Priority 3: M-PESA (for Kenya mobile payments)
+   Priority 4: Bank transfer (for large donations) */

@@ -1,0 +1,506 @@
+/**
+ * GiveWP Custom Styles for EducateHers Kenya
+ * Matches the SHOFCO-inspired donation page design
+ */
+
+/* ==========================================================================
+   GiveWP Form Container
+   ========================================================================== */
+
+.educatehers-donation-form {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.give-form-wrap {
+    padding: 0;
+    background: white;
+    border: none;
+    box-shadow: none;
+}
+
+/* ==========================================================================
+   Donation Levels (Amount Selection)
+   ========================================================================== */
+
+.give-donation-levels-wrap {
+    background: #f8f9fa;
+    padding: 30px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.give-donation-levels-wrap legend {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.give-donation-levels {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.give-donation-level-btn {
+    background: white;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    padding: 15px 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: var(--text-dark);
+    text-decoration: none;
+    display: block;
+}
+
+.give-donation-level-btn:hover,
+.give-donation-level-btn.give-default-level {
+    border-color: var(--primary-orange);
+    background: var(--primary-orange);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+}
+
+.give-donation-level-btn .give-currency-symbol,
+.give-donation-level-btn .give-amount {
+    font-weight: 700;
+}
+
+/* Custom Amount Field */
+.give-total-wrap {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    border: 2px solid #e9ecef;
+    margin-top: 15px;
+}
+
+.give-total-wrap label {
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 10px;
+    display: block;
+}
+
+.give-text-input.give-amount-top {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: border-color 0.3s ease;
+}
+
+.give-text-input.give-amount-top:focus {
+    border-color: var(--primary-orange);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.1);
+}
+
+/* ==========================================================================
+   Personal Information Section
+   ========================================================================== */
+
+.give-section-break {
+    background: #f8f9fa;
+    padding: 30px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.give-section-break legend {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+}
+
+.give-form-row {
+    margin-bottom: 20px;
+}
+
+.give-form-row.give-form-row-wide {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.give-form-row label {
+    display: block;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+}
+
+.give-input,
+.give-text-input,
+.give-select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+    background: white;
+}
+
+.give-input:focus,
+.give-text-input:focus,
+.give-select:focus {
+    border-color: var(--primary-orange);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.1);
+}
+
+/* ==========================================================================
+   Payment Methods
+   ========================================================================== */
+
+.give-gateway-option-wrap {
+    background: white;
+    padding: 30px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.give-gateway-option-wrap legend {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+}
+
+.give-gateway-option {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 10px;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: white;
+}
+
+.give-gateway-option:hover,
+.give-gateway-option.give-gateway-option-selected {
+    border-color: var(--primary-orange);
+    background: rgba(255, 107, 53, 0.05);
+}
+
+.give-gateway-option input[type="radio"] {
+    margin-right: 12px;
+    width: 18px;
+    height: 18px;
+}
+
+.give-gateway-option label {
+    font-weight: 600;
+    color: var(--text-dark);
+    cursor: pointer;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    flex: 1;
+}
+
+.give-gateway-option .give-gateway-option-label::after {
+    content: "";
+    margin-left: auto;
+    width: 24px;
+    height: 24px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* Payment method icons */
+.give-gateway-option[data-gateway="stripe"] .give-gateway-option-label::after {
+    background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iMTciIHZpZXdCb3g9IjAgMCA0MCAxNyIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTE4LjQzNzUgMi42MjVDMTguNDM3NSAxLjk1MzEyIDE4Ljk2ODggMS40MjE4OCAxOS42NDA2IDEuNDIxODhIMjAuODQzOEMyMS41MTU2IDEuNDIxODggMjIuMDQ2OSAxLjk1MzEyIDIyLjA0NjkgMi42MjVWMTMuNzVDMjIuMDQ2OSAxNC40MjE5IDIxLjUxNTYgMTQuOTUzMSAyMC44NDM4IDE0Ljk1MzFIMTkuNjQwNkMxOC45Njg4IDE0Ljk1MzEgMTguNDM3NSAxNC40MjE5IDE4LjQzNzUgMTMuNzVWMi42MjVaIiBmaWxsPSIjNjM1QkZGIi8+Cjwvc3ZnPgo=');
+}
+
+.give-gateway-option[data-gateway="paypal"] .give-gateway-option-label::after {
+    background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTkuNSAyLjI1SDE0LjI1QzE2Ljg3NSAyLjI1IDE5IDQuMzc1IDE5IDdDMTkgOS42MjUgMTYuODc1IDExLjc1IDE0LjI1IDExLjc1SDEyTDExLjI1IDE1SDguMjVMOS41IDIuMjVaIiBmaWxsPSIjMDAzMDg3Ii8+CjxwYXRoIGQ9Ik03LjUgOC4yNUgxMkMxNC42MjUgOC4yNSAxNi43NSAxMC4zNzUgMTYuNzUgMTNDMTYuNzUgMTUuNjI1IDE0LjYyNSAxNy43NSAxMiAxNy43NUg5Ljc1TDkgMjEuNzVINkw3LjUgOC4yNVoiIGZpbGw9IiMwMDlDREUiLz4KPC9zdmc+Cg==');
+}
+
+/* ==========================================================================
+   Dedication Section (Custom)
+   ========================================================================== */
+
+.give-dedication-section {
+    background: #f8f9fa;
+    padding: 30px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.give-dedication-section h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+}
+
+.give-dedication-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.give-dedication-options label {
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    background: white;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.give-dedication-options label:hover,
+.give-dedication-options label:has(input:checked) {
+    border-color: var(--primary-orange);
+    background: rgba(255, 107, 53, 0.05);
+}
+
+.give-dedication-options input[type="radio"] {
+    margin-right: 10px;
+    width: 16px;
+    height: 16px;
+}
+
+.give-dedication-details {
+    display: grid;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.give-dedication-details input,
+.give-dedication-details textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.give-dedication-details textarea {
+    min-height: 100px;
+    resize: vertical;
+    font-family: inherit;
+}
+
+.give-dedication-details input:focus,
+.give-dedication-details textarea:focus {
+    border-color: var(--primary-orange);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.1);
+}
+
+/* ==========================================================================
+   Submit Button
+   ========================================================================== */
+
+.give-submit-button-wrap {
+    background: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.give-btn {
+    background: var(--primary-orange);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 15px 40px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    min-width: 200px;
+}
+
+.give-btn:hover {
+    background: #e55a3b;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 107, 53, 0.4);
+}
+
+.give-btn:active {
+    transform: translateY(0);
+}
+
+/* Loading state */
+.give-btn.give-loading {
+    opacity: 0.7;
+    cursor: not-allowed;
+    position: relative;
+}
+
+.give-btn.give-loading::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 20px;
+    height: 20px;
+    border: 2px solid white;
+    border-top: 2px solid transparent;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: translate(-50%, -50%) rotate(0deg); }
+    100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+/* ==========================================================================
+   Success Message Styling
+   ========================================================================== */
+
+.give-success-message.educatehers-success {
+    background: linear-gradient(135deg, var(--primary-orange), #ff8a50);
+    color: white;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.give-success-message.educatehers-success h3 {
+    font-size: 1.75rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.give-success-message.educatehers-success p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    opacity: 0.95;
+}
+
+.success-next-steps {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.success-next-steps h4 {
+    font-size: 1.25rem;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.success-next-steps ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.success-next-steps li {
+    padding: 8px 0;
+    position: relative;
+    padding-left: 25px;
+}
+
+.success-next-steps li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    font-weight: bold;
+    color: white;
+}
+
+/* ==========================================================================
+   Responsive Design
+   ========================================================================== */
+
+@media (max-width: 768px) {
+    .give-donation-levels {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+    
+    .give-form-row.give-form-row-wide {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .give-dedication-options {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    
+    .educatehers-donation-form {
+        margin: 10px;
+        border-radius: 8px;
+    }
+    
+    .give-section-break,
+    .give-gateway-option-wrap,
+    .give-submit-button-wrap,
+    .give-dedication-section {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .give-donation-levels {
+        grid-template-columns: 1fr;
+    }
+    
+    .give-btn {
+        width: 100%;
+        padding: 15px 20px;
+    }
+    
+    .give-success-message.educatehers-success {
+        padding: 30px 20px;
+    }
+    
+    .give-success-message.educatehers-success h3 {
+        font-size: 1.5rem;
+    }
+}
+
+/* ==========================================================================
+   Integration with Main Site Styles
+   ========================================================================== */
+
+.educatehers-donation-form * {
+    box-sizing: border-box;
+}
+
+/* Ensure consistent typography */
+.educatehers-donation-form {
+    font-family: var(--font-family, 'Inter', sans-serif);
+    line-height: 1.6;
+}
+
+/* Ensure consistent colors */
+.educatehers-donation-form {
+    --primary-orange: #ff6b35;
+    --primary-blue: #00bcd4;
+    --text-dark: #2d3748;
+    --text-light: #718096;
+    --background-light: #f8f9fa;
+}

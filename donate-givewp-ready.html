@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate - EducateHers Kenya (GiveWP Integration)</title>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/pages.css">
+    <link rel="stylesheet" href="assets/css/seo-accessibility.css">
+    
+    <!-- GiveWP Custom Styles -->
+    <link rel="stylesheet" href="wp-theme/assets/css/give-custom.css">
+    
+    <meta name="description" content="Support EducateHers Kenya's mission to empower girls through education. Your donation creates lasting change through scholarships, mentorship, and safe learning spaces.">
+    <meta name="keywords" content="donate, education, girls empowerment, Kenya, scholarships, mentorship">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Donate to EducateHers Kenya - Empower Girls Through Education">
+    <meta property="og:description" content="Your donation transforms lives by providing educational opportunities and safe learning spaces for girls across Kenya.">
+    <meta property="og:image" content="assets/images/og-donate.jpg">
+    <meta property="og:url" content="https://educateherskenya.net/donate">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Donate to EducateHers Kenya">
+    <meta name="twitter:description" content="Support girls' education in Kenya. Every donation makes a difference.">
+    <meta name="twitter:image" content="assets/images/twitter-donate.jpg">
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "NGO",
+        "name": "EducateHers Kenya",
+        "url": "https://educateherskenya.net",
+        "logo": "https://educateherskenya.net/assets/images/logo.png",
+        "sameAs": [
+            "https://facebook.com/educateherskenya",
+            "https://twitter.com/educateherskenya",
+            "https://instagram.com/educateherskenya"
+        ],
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+254-700-000-000",
+            "contactType": "donations"
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <!-- Logo -->
+                <div class="nav-logo">
+                    <a href="index.html">
+                        <img src="assets/images/logo.svg" alt="EducateHers Kenya" class="logo-img">
+                        <span class="logo-text">EducateHers Kenya</span>
+                    </a>
+                </div>
+
+                <!-- Navigation Menu -->
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle">Programs</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="programs/digital-literacy.html">Digital Literacy</a></li>
+                            <li><a href="programs/education-scholarships.html">Education Scholarships</a></li>
+                            <li><a href="programs/mentorship.html">Mentorship Program</a></li>
+                            <li><a href="programs/safe-learning-spaces.html">Safe Learning Spaces</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="impact.html" class="nav-link">Our Impact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="events.html" class="nav-link">Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="donate.html" class="nav-link active">Donate</a>
+                    </li>
+                </ul>
+
+                <!-- Mobile Menu Toggle -->
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="donation-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1>Empower Girls Through Education</h1>
+                        <p class="hero-subtitle">Your donation creates lasting change by providing educational opportunities, mentorship, and safe learning spaces for girls across Kenya.</p>
+                        
+                        <div class="impact-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">2,500+</div>
+                                <div class="stat-label">Girls Educated</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">50+</div>
+                                <div class="stat-label">Communities Reached</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">85%</div>
+                                <div class="stat-label">Graduation Rate</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">15</div>
+                                <div class="stat-label">Programs Running</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-image">
+                        <img src="assets/images/hero-donation.jpg" alt="Girls learning together" loading="lazy">
+                        <div class="hero-badge">
+                            <div class="badge-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="badge-text">
+                                <strong>Trusted Nonprofit</strong>
+                                <span>Tax-deductible donations</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GiveWP Integration Section -->
+        <section class="donation-form-section">
+            <div class="container">
+                <div class="form-intro">
+                    <h2>Make Your Impact Today</h2>
+                    <p>Choose an amount below to get started. Every donation, no matter the size, makes a real difference in a girl's life.</p>
+                </div>
+                
+                <div class="donation-form-container">
+                    <!-- GiveWP Form Integration -->
+                    <div class="givewp-integration">
+                        <!-- This will be replaced with actual GiveWP shortcode -->
+                        <div class="setup-instructions">
+                            <h3><i class="fas fa-rocket"></i> Ready for GiveWP Integration!</h3>
+                            <p>Your donation page is now ready for GiveWP. Follow these steps:</p>
+                            
+                            <ol class="setup-steps">
+                                <li>
+                                    <strong>Install GiveWP Plugin</strong>
+                                    <span>Go to WordPress Admin → Plugins → Add New → Search "GiveWP"</span>
+                                </li>
+                                <li>
+                                    <strong>Create Donation Form</strong>
+                                    <span>Donations → All Forms → Add New → Configure your form</span>
+                                </li>
+                                <li>
+                                    <strong>Replace This Section</strong>
+                                    <span>Use shortcode: <code>[give_form id="YOUR_FORM_ID"]</code></span>
+                                </li>
+                                <li>
+                                    <strong>Configure Payment Gateways</strong>
+                                    <span>Add Stripe, PayPal, and M-PESA credentials</span>
+                                </li>
+                            </ol>
+                            
+                            <div class="next-steps">
+                                <h4>What You Get:</h4>
+                                <ul>
+                                    <li>✅ Secure payment processing</li>
+                                    <li>✅ Automated tax receipts</li>
+                                    <li>✅ Recurring donation management</li>
+                                    <li>✅ Donor management system</li>
+                                    <li>✅ Detailed reporting & analytics</li>
+                                    <li>✅ Mobile-optimized forms</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="setup-help">
+                                <p><strong>Need Help?</strong> Check the detailed setup guide: <code>GIVEWP-SETUP-GUIDE.md</code></p>
+                            </div>
+                        </div>
+                        
+                        <!-- Preview of what the GiveWP form will look like -->
+                        <div class="givewp-preview">
+                            <h4>Preview: Your GiveWP Form Will Look Like This</h4>
+                            <div class="form-preview-container">
+                                <div class="educatehers-donation-form">
+                                    <div class="give-donation-levels-wrap">
+                                        <legend>Choose Your Donation Amount</legend>
+                                        <div class="give-donation-levels">
+                                            <a href="#" class="give-donation-level-btn">$25</a>
+                                            <a href="#" class="give-donation-level-btn give-default-level">$50</a>
+                                            <a href="#" class="give-donation-level-btn">$100</a>
+                                            <a href="#" class="give-donation-level-btn">$250</a>
+                                            <a href="#" class="give-donation-level-btn">$500</a>
+                                            <a href="#" class="give-donation-level-btn">Custom</a>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="give-section-break">
+                                        <legend>Personal Information</legend>
+                                        <div class="preview-fields">
+                                            <div class="field-preview">First Name</div>
+                                            <div class="field-preview">Last Name</div>
+                                            <div class="field-preview">Email Address</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="give-gateway-option-wrap">
+                                        <legend>Payment Method</legend>
+                                        <div class="give-gateway-option give-gateway-option-selected">
+                                            <input type="radio" checked>
+                                            <label>Credit/Debit Card (Stripe)</label>
+                                        </div>
+                                        <div class="give-gateway-option">
+                                            <input type="radio">
+                                            <label>PayPal</label>
+                                        </div>
+                                        <div class="give-gateway-option">
+                                            <input type="radio">
+                                            <label>M-PESA (Kenya)</label>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="give-submit-button-wrap">
+                                        <button class="give-btn">Donate $50</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Impact Breakdown -->
+        <section class="impact-breakdown">
+            <div class="container">
+                <h2>Your Impact in Action</h2>
+                <p class="section-subtitle">See exactly how your donation creates change in the lives of girls across Kenya.</p>
+                
+                <div class="impact-grid">
+                    <div class="impact-item">
+                        <div class="impact-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="impact-content">
+                            <h3>$25</h3>
+                            <h4>School Supplies</h4>
+                            <p>Provides a full set of school supplies for one girl for an entire month, including books, pens, and learning materials.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="impact-item">
+                        <div class="impact-icon">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <div class="impact-content">
+                            <h3>$50</h3>
+                            <h4>Digital Literacy Training</h4>
+                            <p>Funds comprehensive digital literacy training for one girl, preparing her for the modern workforce.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="impact-item">
+                        <div class="impact-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="impact-content">
+                            <h3>$100</h3>
+                            <h4>Mentorship Program</h4>
+                            <p>Sponsors a full month of our mentorship program, connecting girls with successful women role models.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="impact-item">
+                        <div class="impact-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <div class="impact-content">
+                            <h3>$250</h3>
+                            <h4>Safe Learning Space</h4>
+                            <p>Helps create and maintain safe learning spaces where girls can study without fear or interruption.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="impact-item">
+                        <div class="impact-icon">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <div class="impact-content">
+                            <h3>$500</h3>
+                            <h4>Semester Scholarship</h4>
+                            <p>Funds a full semester scholarship, covering tuition, books, and supplies for a deserving student.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="impact-item">
+                        <div class="impact-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <div class="impact-content">
+                            <h3>$1,000</h3>
+                            <h4>Classroom Support</h4>
+                            <p>Supports an entire classroom for a month, including teacher training, materials, and program coordination.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rest of the page content remains the same -->
+        <!-- ... (Trust indicators, testimonials, FAQ, contact sections) ... -->
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Main Footer Content -->
+            <div class="footer-content">
+                <!-- Logo and Mission Section -->
+                <div class="footer-column footer-logo">
+                    <div class="footer-brand">
+                        <img src="assets/images/logo.svg" alt="EducateHers Kenya" class="footer-logo-img">
+                        <h3>EducateHers Kenya</h3>
+                    </div>
+                    <p>Empowering girls and women through education, mentorship, and sustainable programs that create lasting change in communities across Kenya.</p>
+                    
+                    <!-- Social Media Links -->
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links Section -->
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="impact.html">Our Impact</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="donate.html">Donate</a></li>
+                    </ul>
+                </div>
+
+                <!-- Programs Section -->
+                <div class="footer-column">
+                    <h3>Our Programs</h3>
+                    <ul class="footer-menu">
+                        <li><a href="programs/digital-literacy.html">Digital Literacy</a></li>
+                        <li><a href="programs/education-scholarships.html">Education Scholarships</a></li>
+                        <li><a href="programs/mentorship.html">Mentorship Program</a></li>
+                        <li><a href="programs/safe-learning-spaces.html">Safe Learning Spaces</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Information Section -->
+                <div class="footer-column footer-contact">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Nairobi, Kenya</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+254700000000">+254 700 000 000</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@educateherskenya.net">info@educateherskenya.net</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <div class="copyright">
+                        <p>&copy; 2025 EducateHers Kenya. All rights reserved.</p>
+                    </div>
+                    <div class="footer-bottom-links">
+                        <ul class="footer-legal-menu">
+                            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                            <li><a href="terms-of-service.html">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

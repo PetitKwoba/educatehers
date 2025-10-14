@@ -1,0 +1,132 @@
+<!-- Placeholder images for the website -->
+<!-- Replace these with actual images when implementing -->
+
+<!-- Logo -->
+<!-- assets/images/logo.png -->
+<!-- Logo features orange figures representing empowerment and education rising above a blue globe, with "EDUCATEHERS" in orange and blue text -->
+
+<!-- Hero Image -->
+<!-- assets/images/kenyan-girls-education.jpg -->
+<!-- Photo of Kenyan girls in school uniforms studying or in a classroom setting -->
+
+<!-- About Page Images -->
+<!-- assets/images/about-us.jpg -->
+<!-- Group photo of girls and teachers in a school environment -->
+
+<!-- assets/images/founder-story.jpg -->
+<!-- Photo of Dr. Grace Wanjiku with students or in an educational setting -->
+
+<!-- Team Photos -->
+<!-- assets/images/team-grace.jpg -->
+<!-- Professional headshot of Dr. Grace Wanjiku -->
+
+<!-- assets/images/team-mary.jpg -->
+<!-- Professional headshot of Mary Akinyi -->
+
+<!-- assets/images/team-james.jpg -->
+<!-- Professional headshot of James Mwangi -->
+
+<!-- assets/images/team-sarah.jpg -->
+<!-- Professional headshot of Sarah Mutiso -->
+
+<!-- Success Stories -->
+<!-- assets/images/aisha-story.jpg -->
+<!-- Photo of Aisha in graduation attire or studying medicine -->
+
+<!-- assets/images/fatuma-story.jpg -->
+<!-- Photo of Fatuma with engineering or STEM materials -->
+
+<!-- assets/images/mary-story.jpg -->
+<!-- Photo of Mary in teaching environment -->
+
+<!-- Partner Logos -->
+<!-- assets/images/partner-unesco.png -->
+<!-- UNESCO logo -->
+
+<!-- assets/images/partner-unicef.png -->
+<!-- UNICEF logo -->
+
+<!-- assets/images/partner-world-bank.png -->
+<!-- World Bank logo -->
+
+<!-- assets/images/partner-plan.png -->
+<!-- Plan International logo -->
+
+<!-- assets/images/partner-moe.png -->
+<!-- Kenya Ministry of Education logo -->
+
+<!-- assets/images/partner-local.png -->
+<!-- Local community partners logo -->
+
+<!-- Program Images -->
+<!-- Create placeholder images for each program with appropriate descriptions -->
+
+Image Requirements for Implementation:
+========================================
+
+1. Logo (logo.png):
+   - Orange and blue color scheme matching the brand
+   - Features rising figures and globe design
+   - Education/empowerment symbolism
+   - 200x200px minimum
+   
+   *** LOGO DESIGN PROVIDED ***
+   The logo features:
+   - Orange figures representing empowerment rising upward
+   - Blue wireframe globe symbolizing global impact
+   - "EDUCATE" in blue/teal (#00bcd4)
+   - "HERS" in orange (#ff6b35)
+   - Tagline: "Educate her, Empower the World"
+
+2. Hero Image (kenyan-girls-education.jpg):
+   - High-quality photo of Kenyan girls in educational setting
+   - Bright, hopeful atmosphere
+   - School uniforms visible
+   - 1200x800px minimum
+
+3. About Images:
+   - Professional photos showing real impact
+   - Authentic Kenyan educational environments
+   - High resolution for web use
+   - Diverse representation
+
+4. Team Photos:
+   - Professional headshots
+   - Consistent styling
+   - 400x400px minimum
+   - Good lighting and quality
+
+5. Success Story Images:
+   - Photos of real beneficiaries (with permission)
+   - Show achievement and progress
+   - Authentic and inspiring
+   - 600x400px minimum
+
+6. Partner Logos:
+   - Official organization logos
+   - PNG format with transparency
+   - High resolution for crisp display
+   - Consistent sizing
+
+UPDATED COLOR PALETTE:
+======================
+Primary Color: #ff6b35 (Orange - main brand color from logo)
+Secondary Color: #00bcd4 (Blue/Teal - from globe in logo)
+Accent Color: #ff8a50 (Light orange for accents)
+Text Dark: #333
+Text Light: #666
+Background Light: #f9f9f9
+White: #ffffff
+
+To use these images:
+1. Create the assets/images/ directory
+2. Add actual photos and logos
+3. Ensure proper licensing and permissions
+4. Optimize for web (compress while maintaining quality)
+5. Use descriptive alt text for accessibility
+
+Image Sources:
+- Commission professional photographer for authentic photos
+- Use stock photos as temporary placeholders
+- Request official logos from partner organizations
+- Ensure all images have proper usage rights

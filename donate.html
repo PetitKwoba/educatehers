@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate - EducateHers Kenya | Transform Lives Through Education</title>
+    <meta name="description" content="Your donation transforms lives. Support girls' education in Kenya with secure, transparent giving. 95% of funds go directly to programs. Donate today.">
+    <meta name="keywords" content="donate Kenya girls education, support women empowerment, charity donation Kenya, girls scholarship fund">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Donate - EducateHers Kenya | Transform Lives Through Education">
+    <meta property="og:description" content="Your donation transforms lives. Support girls' education in Kenya with secure, transparent giving. 95% of funds go directly to programs.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://educateherskenya.net/donate.html">
+    <meta property="og:image" content="https://educateherskenya.net/assets/images/donate-social.jpg">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Donate - EducateHers Kenya">
+    <meta name="twitter:description" content="Transform lives through education. Your donation directly supports girls in Kenya.">
+    <meta name="twitter:image" content="https://educateherskenya.net/assets/images/donate-social.jpg">
+    
+    <!-- Favicon and Icons -->
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16x16.png">
+    <link rel="manifest" href="site.webmanifest">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/pages.css">
+    <link rel="stylesheet" href="assets/css/seo-accessibility.css">
+    <link rel="stylesheet" href="assets/css/modern-enhancements.css">
+    
+    <!-- Payment Processing Scripts -->
+    <script src="https://js.stripe.com/v3/"></script>
+    <script src="https://www.paypal.com/sdk/js?client-id=YOUR_PAYPAL_CLIENT_ID&currency=USD"></script>
+    <meta name="csrf-token" content="csrf-token-placeholder">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "DonateAction",
+        "name": "Support Girls' Education in Kenya",
+        "description": "Help transform lives through education. Your donation supports scholarships, digital literacy, mentorship, and safe learning spaces for girls in Kenya.",
+        "recipient": {
+            "@type": "Nonprofit501c3",
+            "name": "EducateHers Kenya",
+            "url": "https://educateherskenya.net",
+            "logo": "https://educateherskenya.net/assets/images/logo.svg",
+            "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "KE",
+                "addressRegion": "Nairobi"
+            }
+        },
+        "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "USD",
+            "price": "25"
+        }
+    }
+    </script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header class="site-header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="assets/images/logo.svg" alt="EducateHers Kenya Logo" class="logo-img">
+                <span>EducateHers Kenya</span>
+            </div>
+            <nav class="main-nav" id="main-nav">
+                <ul class="nav-left">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" aria-expanded="false" aria-haspopup="true">
+                            Programs <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <ul class="dropdown-menu" role="menu">
+                            <li><a href="programs/education-scholarships.html" class="dropdown-item" role="menuitem">Education & Scholarships</a></li>
+                            <li><a href="programs/mentorship.html" class="dropdown-item" role="menuitem">Mentorship Programs</a></li>
+                            <li><a href="programs/digital-literacy.html" class="dropdown-item" role="menuitem">Digital Literacy</a></li>
+                            <li><a href="programs/safe-learning-spaces.html" class="dropdown-item" role="menuitem">Safe Learning Spaces</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="impact.html" class="nav-link">Impact</a></li>
+                    <li><a href="events.html" class="nav-link">Events</a></li>
+                </ul>
+                <ul class="nav-right">
+                    <!-- Search Form -->
+                    <li class="search-item">
+                        <form class="search-form" role="search" aria-label="Site search">
+                            <div class="search-input-group">
+                                <input type="search" placeholder="Search..." aria-label="Search site content" required>
+                                <button type="submit" aria-label="Submit search">
+                                    <i class="fas fa-search" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </li>
+                    <!-- CTA Buttons -->
+                    <li><a href="donate.html" class="btn btn-primary nav-cta">Donate</a></li>
+                    <li><a href="#volunteer" class="btn btn-outline nav-cta">Get Involved</a></li>
+                </ul>
+                
+                <!-- Mobile Navigation Footer -->
+                <div class="mobile-nav-footer">
+                    <div class="mobile-contact">
+                        <h3>Contact Us</h3>
+                        <p><i class="fas fa-envelope"></i> info@educateherskenya.net</p>
+                        <p><i class="fas fa-phone"></i> +254 700 000 000</p>
+                    </div>
+                    <div class="mobile-social">
+                        <h3>Follow Us</h3>
+                        <div class="social-links">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <button class="mobile-close" aria-label="Close mobile menu">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+            </nav>
+            <div class="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="main-nav">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="donate-hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Your Generosity Creates Lasting Hope</h1>
+                    <p class="hero-subtitle">Every donation transforms lives and builds sustainable futures for girls in Kenya. Your support creates ripple effects that strengthen entire communities.</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">95%</span>
+                            <span class="stat-label">of funds go directly to programs</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">1,200+</span>
+                            <span class="stat-label">girls supported this year</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">communities reached</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="assets/images/girls-studying.jpg" alt="Girls studying together in Kenya" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- Donation Form Section -->
+        <section class="donation-section">
+            <div class="container">
+                <div class="donation-wrapper">
+                    <!-- Impact Preview -->
+                    <div class="donation-sidebar">
+                        <div class="impact-preview">
+                            <h3>Your Impact</h3>
+                            <div class="impact-breakdown" id="impact-breakdown">
+                                <div class="impact-item">
+                                    <div class="impact-icon">
+                                        <i class="fas fa-graduation-cap"></i>
+                                    </div>
+                                    <div class="impact-text">
+                                        <p><strong>$25</strong> provides school supplies for one girl for a month</p>
+                                    </div>
+                                </div>
+                                <div class="impact-item">
+                                    <div class="impact-icon">
+                                        <i class="fas fa-laptop"></i>
+                                    </div>
+                                    <div class="impact-text">
+                                        <p><strong>$50</strong> funds digital literacy training for one girl</p>
+                                    </div>
+                                </div>
+                                <div class="impact-item">
+                                    <div class="impact-icon">
+                                        <i class="fas fa-users"></i>
+                                    </div>
+                                    <div class="impact-text">
+                                        <p><strong>$100</strong> sponsors a full month of mentorship program</p>
+                                    </div>
+                                </div>
+                                <div class="impact-item">
+                                    <div class="impact-icon">
+                                        <i class="fas fa-home"></i>
+                                    </div>
+                                    <div class="impact-text">
+                                        <p><strong>$250</strong> helps create safe learning spaces</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Trust Indicators -->
+                        <div class="trust-indicators">
+                            <h4>Give with Confidence</h4>
+                            <div class="trust-badges">
+                                <div class="trust-badge">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <span>Secure SSL Encryption</span>
+                                </div>
+                                <div class="trust-badge">
+                                    <i class="fas fa-chart-line"></i>
+                                    <span>Transparent Impact Reporting</span>
+                                </div>
+                                <div class="trust-badge">
+                                    <i class="fas fa-award"></i>
+                                    <span>Registered Nonprofit</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Main Donation Form -->
+                    <div class="donation-main">
+                        <div class="donation-form-card">
+                            <div class="form-header">
+                                <h2>Transform a Life Today</h2>
+                                <p>Choose how you'd like to make an impact. Monthly gifts provide steady support that helps us plan ahead and create lasting change.</p>
+                            </div>
+
+                            <form class="donation-form" id="donation-form">
+                                <!-- Donation Type -->
+                                <div class="donation-type">
+                                    <div class="type-buttons">
+                                        <button type="button" class="type-btn active" data-type="monthly">
+                                            <i class="fas fa-sync-alt"></i>
+                                            <span>Monthly</span>
+                                        </button>
+                                        <button type="button" class="type-btn" data-type="once">
+                                            <i class="fas fa-heart"></i>
+                                            <span>Give Once</span>
+                                        </button>
+                                    </div>
+                                    <p class="type-description active" data-type="monthly">
+                                        Your monthly gift provides steady, predictable support, allowing us to plan ahead and create long-term impact.
+                                    </p>
+                                    <p class="type-description" data-type="once">
+                                        A one-time gift makes an immediate impact and helps us respond to urgent needs in our communities.
+                                    </p>
+                                </div>
+
+                                <!-- Amount Selection -->
+                                <div class="amount-selection">
+                                    <h3>Select Amount</h3>
+                                    <div class="amount-buttons">
+                                        <button type="button" class="amount-btn" data-amount="25">$25</button>
+                                        <button type="button" class="amount-btn active" data-amount="50">$50</button>
+                                        <button type="button" class="amount-btn" data-amount="100">$100</button>
+                                        <button type="button" class="amount-btn" data-amount="250">$250</button>
+                                        <button type="button" class="amount-btn" data-amount="500">$500</button>
+                                        <button type="button" class="amount-btn" data-amount="custom">Other</button>
+                                    </div>
+                                    <div class="custom-amount" id="custom-amount">
+                                        <div class="amount-input-group">
+                                            <span class="currency-symbol">$</span>
+                                            <input type="number" id="custom-amount-input" placeholder="0" min="1" max="10000">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Dedication Options -->
+                                <div class="dedication-section">
+                                    <div class="section-toggle">
+                                        <input type="checkbox" id="dedication-toggle" class="toggle-checkbox">
+                                        <label for="dedication-toggle" class="toggle-label">
+                                            <i class="fas fa-heart"></i>
+                                            Dedicate this gift in honor or memory of someone special
+                                        </label>
+                                    </div>
+                                    <div class="dedication-content" id="dedication-content">
+                                        <div class="dedication-type">
+                                            <label>
+                                                <input type="radio" name="dedication_type" value="honor">
+                                                In Honor Of
+                                            </label>
+                                            <label>
+                                                <input type="radio" name="dedication_type" value="memory">
+                                                In Memory Of
+                                            </label>
+                                        </div>
+                                        <div class="form-group">
+                                            <input type="text" id="dedication-name" placeholder="Person's name">
+                                        </div>
+                                        <div class="form-group">
+                                            <textarea id="dedication-message" placeholder="Optional personal message" rows="3"></textarea>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Donor Information -->
+                                <div class="donor-info">
+                                    <h3>Your Information</h3>
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <input type="text" id="first-name" placeholder="First Name" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <input type="text" id="last-name" placeholder="Last Name" required>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <input type="email" id="email" placeholder="Email Address" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <input type="tel" id="phone" placeholder="Phone Number (Optional)">
+                                    </div>
+                                    <div class="form-group">
+                                        <input type="text" id="address" placeholder="Address (Optional for tax receipt)">
+                                    </div>
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <input type="text" id="city" placeholder="City">
+                                        </div>
+                                        <div class="form-group">
+                                            <input type="text" id="country" placeholder="Country">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Payment Information -->
+                                <div class="payment-info">
+                                    <h3>Payment Information</h3>
+                                    <div class="payment-methods">
+                                        <label class="payment-method active">
+                                            <input type="radio" name="payment_method" value="card" checked>
+                                            <i class="fas fa-credit-card"></i>
+                                            Credit/Debit Card
+                                        </label>
+                                        <label class="payment-method">
+                                            <input type="radio" name="payment_method" value="paypal">
+                                            <i class="fab fa-paypal"></i>
+                                            PayPal
+                                        </label>
+                                        <label class="payment-method">
+                                            <input type="radio" name="payment_method" value="mpesa">
+                                            <i class="fas fa-mobile-alt"></i>
+                                            M-PESA
+                                        </label>
+                                        <label class="payment-method">
+                                            <input type="radio" name="payment_method" value="stripe">
+                                            <i class="fab fa-stripe"></i>
+                                            Stripe
+                                        </label>
+                                        <label class="payment-method">
+                                            <input type="radio" name="payment_method" value="bank">
+                                            <i class="fas fa-university"></i>
+                                            Bank Transfer
+                                        </label>
+                                        <label class="payment-method">
+                                            <input type="radio" name="payment_method" value="airtel">
+                                            <i class="fas fa-mobile"></i>
+                                            Airtel Money
+                                        </label>
+                                    </div>
+
+                                    <!-- Card Details -->
+                                    <div class="payment-details" id="card-details">
+                                        <div class="form-group">
+                                            <input type="text" id="card-number" placeholder="Card Number" pattern="[0-9\s]{13,19}" maxlength="19">
+                                        </div>
+                                        <div class="form-row">
+                                            <div class="form-group">
+                                                <input type="text" id="expiry" placeholder="MM/YY" pattern="[0-9]{2}/[0-9]{2}" maxlength="5">
+                                            </div>
+                                            <div class="form-group">
+                                                <input type="text" id="cvv" placeholder="CVV" pattern="[0-9]{3,4}" maxlength="4">
+                                            </div>
+                                        </div>
+                                        <div class="form-group">
+                                            <input type="text" id="cardholder-name" placeholder="Cardholder Name">
+                                        </div>
+                                    </div>
+
+                                    <!-- M-PESA Details -->
+                                    <div class="payment-details" id="mpesa-details" style="display: none;">
+                                        <div class="mpesa-info">
+                                            <div class="mpesa-instructions">
+                                                <h4><i class="fas fa-mobile-alt"></i> M-PESA Payment Instructions</h4>
+                                                <ol>
+                                                    <li>Go to M-PESA on your phone</li>
+                                                    <li>Select "Lipa na M-PESA"</li>
+                                                    <li>Select "Buy Goods and Services"</li>
+                                                    <li>Enter Till Number: <strong>123456</strong></li>
+                                                    <li>Enter Amount: <strong id="mpesa-amount">KES 5,000</strong></li>
+                                                    <li>Enter your M-PESA PIN</li>
+                                                    <li>Confirm payment</li>
+                                                </ol>
+                                            </div>
+                                            <div class="form-group">
+                                                <input type="tel" id="mpesa-phone" placeholder="Your M-PESA Phone Number (07xxxxxxxx)" pattern="[0-9]{10}">
+                                                <small>We'll send a confirmation to this number</small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- PayPal Details -->
+                                    <div class="payment-details" id="paypal-details" style="display: none;">
+                                        <div class="paypal-info">
+                                            <p><i class="fab fa-paypal"></i> You will be redirected to PayPal to complete your secure payment.</p>
+                                            <div class="paypal-benefits">
+                                                <ul>
+                                                    <li><i class="fas fa-shield-alt"></i> Secure payment processing</li>
+                                                    <li><i class="fas fa-undo"></i> Buyer protection</li>
+                                                    <li><i class="fas fa-globe"></i> International donations welcome</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Stripe Details -->
+                                    <div class="payment-details" id="stripe-details" style="display: none;">
+                                        <div class="stripe-info">
+                                            <p><i class="fab fa-stripe"></i> Secure payment powered by Stripe</p>
+                                            <div id="stripe-elements">
+                                                <!-- Stripe Elements will be inserted here -->
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Bank Transfer Details -->
+                                    <div class="payment-details" id="bank-details" style="display: none;">
+                                        <div class="bank-info">
+                                            <h4><i class="fas fa-university"></i> Bank Transfer Details</h4>
+                                            <div class="bank-account">
+                                                <div class="account-detail">
+                                                    <strong>Bank Name:</strong> Equity Bank Kenya
+                                                </div>
+                                                <div class="account-detail">
+                                                    <strong>Account Name:</strong> EducateHers Kenya
+                                                </div>
+                                                <div class="account-detail">
+                                                    <strong>Account Number:</strong> 1234567890
+                                                </div>
+                                                <div class="account-detail">
+                                                    <strong>SWIFT Code:</strong> EQBLKENA
+                                                </div>
+                                                <div class="account-detail">
+                                                    <strong>Reference:</strong> DONATION-<span id="donation-ref">001</span>
+                                                </div>
+                                            </div>
+                                            <p class="bank-note">
+                                                <i class="fas fa-info-circle"></i>
+                                                Please include the reference number in your transfer description and email us a copy of the transfer receipt.
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Airtel Money Details -->
+                                    <div class="payment-details" id="airtel-details" style="display: none;">
+                                        <div class="airtel-info">
+                                            <div class="airtel-instructions">
+                                                <h4><i class="fas fa-mobile"></i> Airtel Money Payment Instructions</h4>
+                                                <ol>
+                                                    <li>Dial *334#</li>
+                                                    <li>Select "Send Money"</li>
+                                                    <li>Select "To Merchant"</li>
+                                                    <li>Enter Merchant Code: <strong>654321</strong></li>
+                                                    <li>Enter Amount: <strong id="airtel-amount">KES 5,000</strong></li>
+                                                    <li>Enter your Airtel Money PIN</li>
+                                                    <li>Confirm payment</li>
+                                                </ol>
+                                            </div>
+                                            <div class="form-group">
+                                                <input type="tel" id="airtel-phone" placeholder="Your Airtel Phone Number (07xxxxxxxx)" pattern="[0-9]{10}">
+                                                <small>We'll send a confirmation to this number</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Privacy & Communication Preferences -->
+                                <div class="preferences">
+                                    <div class="preference-item">
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" id="email-updates" checked>
+                                            <span class="checkmark"></span>
+                                            Send me updates about our impact and programs
+                                        </label>
+                                    </div>
+                                    <div class="preference-item">
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" id="anonymous-gift">
+                                            <span class="checkmark"></span>
+                                            Make this an anonymous gift
+                                        </label>
+                                    </div>
+                                    <div class="preference-item">
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" id="tax-receipt" checked>
+                                            <span class="checkmark"></span>
+                                            Send me a tax receipt
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <!-- Submit Button -->
+                                <div class="form-submit">
+                                    <button type="submit" class="donate-submit-btn">
+                                        <span class="btn-text">Complete Donation</span>
+                                        <span class="btn-amount">$50</span>
+                                        <i class="fas fa-heart"></i>
+                                    </button>
+                                    <p class="security-note">
+                                        <i class="fas fa-lock"></i>
+                                        Your payment information is secure and encrypted
+                                    </p>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Other Ways to Give -->
+        <section class="other-ways">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Other Ways to Give</h2>
+                    <p>Explore different ways to support our mission and make a lasting impact</p>
+                </div>
+                
+                <div class="giving-options">
+                    <div class="giving-option">
+                        <div class="option-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3>Corporate Partnerships</h3>
+                        <p>Partner with us to create meaningful CSR programs that align with your company values while making a significant impact on girls' education.</p>
+                        <a href="mailto:partnerships@educateherskenya.net" class="option-link">Learn More</a>
+                    </div>
+                    
+                    <div class="giving-option">
+                        <div class="option-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Legacy Giving</h3>
+                        <p>Create a lasting legacy by including EducateHers Kenya in your will. Help ensure future generations of girls have access to quality education.</p>
+                        <a href="mailto:legacy@educateherskenya.net" class="option-link">Learn More</a>
+                    </div>
+                    
+                    <div class="giving-option">
+                        <div class="option-icon">
+                            <i class="fas fa-gift"></i>
+                        </div>
+                        <h3>Gifts of Stock</h3>
+                        <p>Donate appreciated securities and potentially reduce your tax burden while supporting our programs. A tax-efficient way to give back.</p>
+                        <a href="mailto:finance@educateherskenya.net" class="option-link">Learn More</a>
+                    </div>
+                    
+                    <div class="giving-option">
+                        <div class="option-icon">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <h3>Event Fundraising</h3>
+                        <p>Host a fundraising event for EducateHers Kenya. From birthday fundraisers to corporate events, every effort counts.</p>
+                        <a href="mailto:events@educateherskenya.net" class="option-link">Start Fundraising</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Donor Testimonials -->
+        <section class="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Give with Confidence</h2>
+                    <p>Join thousands of donors who trust EducateHers Kenya to create meaningful change</p>
+                </div>
+                
+                <div class="testimonials-grid">
+                    <div class="testimonial">
+                        <div class="testimonial-content">
+                            <p>"EducateHers Kenya is doing incredible work. I've been supporting them for three years and have seen firsthand the impact they make in communities. Their transparency and dedication to results is unmatched."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Sarah Johnson</h4>
+                                <span>Monthly Donor since 2022</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial">
+                        <div class="testimonial-content">
+                            <p>"As a father of two daughters, supporting girls' education globally is close to my heart. EducateHers Kenya's approach is comprehensive and sustainable. They're not just changing individual lives, but entire communities."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Michael Chen</h4>
+                                <span>Corporate Partner</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial">
+                        <div class="testimonial-content">
+                            <p>"What I love about EducateHers Kenya is their focus on long-term impact. They don't just provide education; they build leadership, confidence, and sustainable futures. Every dollar truly makes a difference."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Dr. Amina Hassan</h4>
+                                <span>Legacy Donor</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Frequently Asked Questions</h2>
+                </div>
+                
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>How much of my donation goes directly to programs?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>95% of every donation goes directly to our programs. Only 5% is used for administrative costs, ensuring maximum impact from your generosity.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Is my donation tax-deductible?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, EducateHers Kenya is a registered nonprofit organization. All donations are tax-deductible to the full extent allowed by law. You will receive a tax receipt via email.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Can I cancel my monthly donation anytime?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Absolutely. You can modify or cancel your monthly donation at any time by contacting us at donor@educateherskenya.net or calling +254 700 000 000.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>How will I know my donation is making an impact?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We provide regular impact reports, success stories, and updates on how your donation is being used. Monthly donors receive special updates with detailed program outcomes.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>What payment methods do you accept?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We accept all major credit cards, PayPal, M-PESA, bank transfers, and checks. All online transactions are securely processed with SSL encryption.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact for Questions -->
+        <section class="donation-contact">
+            <div class="container">
+                <div class="contact-content">
+                    <div class="contact-text">
+                        <h2>Have Questions About Giving?</h2>
+                        <p>Our donor relations team is here to help you make the most meaningful impact possible. Whether you have questions about our programs, want to discuss major gifts, or need assistance with your donation, we're here for you.</p>
+                        
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <strong>Email</strong>
+                                    <span>donor@educateherskenya.net</span>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <strong>Phone</strong>
+                                    <span>+254 700 000 000</span>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <strong>Hours</strong>
+                                    <span>Monday - Friday, 9 AM - 5 PM EAT</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-cta">
+                        <a href="mailto:donor@educateherskenya.net" class="btn btn-outline btn-large">Contact Our Team</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>EducateHers Kenya</h4>
+                    <p>Empowering girls through education across Kenya. Building a future where every girl has the opportunity to learn, grow, and lead.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="programs/education-scholarships.html">Education Scholarships</a></li>
+                        <li><a href="programs/mentorship.html">Mentorship Program</a></li>
+                        <li><a href="programs/digital-literacy.html">Digital Literacy</a></li>
+                        <li><a href="programs/safe-learning-spaces.html">Safe Learning Spaces</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Get Involved</h4>
+                    <ul>
+                        <li><a href="donate.html">Donate</a></li>
+                        <li><a href="#contact">Volunteer</a></li>
+                        <li><a href="#contact">Partner with Us</a></li>
+                        <li><a href="#contact">Corporate Sponsorship</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="impact.html">Our Impact</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="#stories">Success Stories</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 EducateHers Kenya. All rights reserved. | Website: educateherskenya.net</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Transparency</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/donation.js"></script>
+    
+    <!-- Modern Interactions Script -->
+    <script src="assets/js/modern-interactions.js"></script>
+</body>
+</html>

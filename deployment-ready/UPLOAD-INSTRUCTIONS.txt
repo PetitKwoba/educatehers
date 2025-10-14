@@ -1,0 +1,55 @@
+﻿# EducateHers Kenya - Upload Instructions
+
+## Files Ready for Upload
+
+### For Static Website (Upload to /public_html/)
+- All HTML files (index.html, about.html, etc.)
+- assets/ folder (complete)
+- programs/ folder (complete)
+- robots.txt
+- sitemap.xml  
+- site.webmanifest
+- .htaccess
+
+### For WordPress Installation
+- wp-theme/ folder â†’ upload to /wp-content/themes/
+
+### Documentation (Keep Local)
+- documentation/ folder â†’ DO NOT upload to public directory
+
+## Upload Steps
+
+1. **Via File Manager:**
+   - Login to Hostinger hPanel
+   - Go to File Manager
+   - Navigate to /public_html/
+   - Upload all files except wp-theme and documentation folders
+
+2. **Via FTP (Recommended for faster upload):**
+   - Use FileZilla or similar FTP client
+   - Connect to your Hostinger FTP
+   - Upload all files to /public_html/
+
+3. **WordPress Theme (if using WordPress):**
+   - Upload wp-theme/ folder to /wp-content/themes/
+   - Rename to /wp-content/themes/educatehers-kenya/
+   - Activate in WordPress admin
+
+## Post-Upload Checklist
+- [ ] Test all pages load correctly
+- [ ] Verify images display properly  
+- [ ] Test contact forms
+- [ ] Check mobile responsiveness
+- [ ] Test donation forms (with test payments)
+- [ ] Verify SSL certificate is active
+- [ ] Set up email accounts
+- [ ] Configure analytics tracking
+
+## Important Notes
+- Replace all test API keys with production keys
+- Update domain references from localhost
+- Set up payment gateway webhooks
+- Configure email SMTP settings
+- Test thoroughly before announcing launch
+
+For detailed instructions, see HOSTINGER-DEPLOYMENT-GUIDE.md

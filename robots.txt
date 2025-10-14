@@ -1,0 +1,134 @@
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://educateherskenya.net/sitemap.xml
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1
+
+# Allow all search engines to access important pages
+Allow: /index.html
+Allow: /about.html
+Allow: /programs.html
+Allow: /events.html
+Allow: /impact.html
+Allow: /contact.html
+Allow: /donate.html
+
+# Allow access to assets
+Allow: /assets/css/
+Allow: /assets/js/
+Allow: /assets/images/
+
+# Disallow admin and sensitive areas (if WordPress is used)
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /wp-content/plugins/
+Disallow: /wp-content/themes/*/
+Disallow: /wp-content/uploads/private/
+
+# Disallow temporary and cache files
+Disallow: /cache/
+Disallow: /tmp/
+Disallow: /*.tmp$
+Disallow: /*.bak$
+
+# Disallow duplicate content
+Disallow: /*?print=1
+Disallow: /*?utm_*
+Disallow: /*?ref=*
+Disallow: /*?source=*
+
+# Disallow search and form pages
+Disallow: /search?
+Disallow: /*?s=*
+Disallow: /cgi-bin/
+
+# Allow social media bots
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+# Special rules for Google
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Googlebot-Image
+Allow: /assets/images/
+Allow: /*.jpg$
+Allow: /*.png$
+Allow: /*.gif$
+Allow: /*.webp$
+Allow: /*.svg$
+
+# Allow Bing
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 2
+
+# Allow Yahoo
+User-agent: Slurp
+Allow: /
+Crawl-delay: 2
+
+# Allow DuckDuckGo
+User-agent: DuckDuckBot
+Allow: /
+
+# Allow Yandex
+User-agent: YandexBot
+Allow: /
+Crawl-delay: 2
+
+# Block bad bots
+User-agent: BadBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+# Block download/scraping bots
+User-agent: *download*
+Disallow: /
+
+User-agent: *scraper*
+Disallow: /
+
+User-agent: *spider*
+Disallow: /
+
+# Additional security
+Disallow: /.git/
+Disallow: /.env
+Disallow: /config/
+Disallow: /database/
+Disallow: /.htaccess
+Disallow: /error_log
+Disallow: /access_log
+
+# Specific file extensions to block
+Disallow: /*.sql$
+Disallow: /*.log$
+Disallow: /*.txt$
+Disallow: /*.zip$
+Disallow: /*.tar.gz$
+
+# Host directive (helps with canonical domain)
+Host: https://educateherskenya.net
+
+# Clean URL preference
+Disallow: /index.php
+Disallow: /*?page_id=*
