@@ -19,6 +19,9 @@ html {
     scroll-behavior: smooth;
 }
 
+/* Ensure browsers offset in-page anchors for the fixed header */
+html { scroll-padding-top: 120px; }
+
 body {
     font-family: 'Open Sans', Arial, sans-serif;
     line-height: 1.6;
@@ -200,6 +203,140 @@ body.menu-open {
     padding: 0.75rem 0;
     border: 1px solid rgba(255, 107, 53, 0.1);
 }
+.events-page { padding-top: 2.5rem; }
+.events-page .container { padding-top: 1rem; padding-bottom: 2rem; }
+
+/* Reduce the scroll offset on small screens where header is taller and space is constrained */
+@media (max-width: 720px) {
+    html { scroll-padding-top: 88px; }
+    .events-page { padding-top: 1.2rem; }
+    #events .section-title, #events h1 { scroll-margin-top: 96px; }
+}
+.events-grid, .events-section .events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+.event-card {
+    background: linear-gradient(180deg, #ffffff 0%, #fffaf6 100%);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.28s cubic-bezier(.2,.9,.3,1), box-shadow 0.28s ease;
+    cursor: default;
+}
+
+.event-card:hover {
+    transform: translateY(-8px) scale(1.01);
+    box-shadow: 0 14px 40px rgba(16, 24, 40, 0.12);
+}
+
+.event-image {
+    position: relative;
+    min-height: 160px;
+    overflow: hidden;
+}
+
+.event-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.event-card:hover .event-image img {
+    transform: scale(1.06) translateY(-4px);
+}
+
+.event-date {
+    position: absolute;
+    right: 12px;
+    top: 12px;
+    background: rgba(0,0,0,0.6);
+    color: #fff;
+    padding: 8px 10px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.event-content {
+    padding: 1.15rem 1.25rem 1.5rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    flex: 1 1 auto;
+}
+
+.event-meta {
+    display: flex;
+    gap: 0.75rem;
+    color: var(--text-light);
+    font-size: 0.86rem;
+    align-items: center;
+}
+
+.event-meta .event-type { background: rgba(0,0,0,0.04); padding: 4px 8px; border-radius: 6px; }
+
+.event-content h3 {
+    font-size: 1.05rem;
+    color: var(--text-dark);
+    margin-top: 0.3rem;
+}
+
+.event-details { display:flex; gap:1rem; color:var(--text-light); font-size:0.9rem; margin-top: auto; }
+.event-details i { color: var(--primary-color); margin-right: 6px; }
+
+.event-attendees, .event-time { display:flex; align-items:center; gap:0.35rem; }
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-primary {
+    background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+    color: var(--white);
+    border: none;
+}
+
+.btn-primary:hover, .btn-primary:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(255,107,53,0.14);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--text-dark);
+    border: 1px solid rgba(51,51,51,0.08);
+}
+
+.btn-outline:hover {
+    background: rgba(255,107,53,0.06);
+    color: var(--primary-color);
+}
+
+/* Accessibility focus states */
+.btn:focus { outline: 3px solid rgba(255,107,53,0.14); outline-offset: 3px; }
+
+/* Small screens tweaks */
+@media (max-width: 720px) {
+    .event-date { right: 8px; top: 8px; padding: 6px 8px; }
+    .event-image { min-height: 140px; }
+    .event-content { padding: 0.9rem; }
+}
 
 .nav-dropdown:hover .dropdown-menu {
     opacity: 1;
@@ -231,6 +368,163 @@ body.menu-open {
     color: var(--primary-color);
     border-left-color: var(--primary-color);
     transform: translateX(2px);
+}
+
+/* ==========================================================================
+   Scoped Overrides for WP Theme Events CSS
+   These rules are intentionally scoped to #events so the theme's
+   .events-page-header and other high-padding rules do not push the
+   Events section too far down in the single-page layout.
+   ========================================================================== */
+
+#events .events-page-header {
+    /* reduce large header padding from theme (was 6rem 0 4rem) */
+    padding: 2.4rem 0 1.6rem;
+}
+
+#events .events-page-header::before {
+    /* disable heavy decorative SVG float animation in single-page context */
+    display: none;
+}
+
+#events .events-page-header h1 {
+    font-size: 2.2rem;
+}
+
+#events .events-container,
+#events .container {
+    /* prefer the main site's container paddings; prevent double padding */
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+#events .events-section {
+    margin-bottom: 2rem;
+}
+
+#events .event-stats,
+#events .events-cta {
+    margin: 2rem 0;
+    padding: 2rem;
+}
+
+@media (max-width: 768px) {
+    /* match theme responsive reductions but scoped to #events */
+    #events .events-page-header {
+        padding: 1.6rem 0 1.2rem;
+    }
+
+    #events .events-page-header h1 {
+        font-size: 1.8rem;
+    }
+
+    #events .events-container,
+    #events .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
+
+
+/* Additional scoped override: the site uses .page-header in index.html —
+   ensure the events section header (within #events) is contained and
+   does not render a full-width decorative background or extra spacing. */
+
+#events .page-header {
+    background: none !important;
+    padding: 1.6rem 0 0.75rem !important;
+    text-align: left;
+    position: relative;
+    overflow: visible;
+}
+
+#events .page-header::before {
+    display: none !important;
+}
+
+#events .page-header h1 {
+    font-size: 2rem;
+    margin-bottom: 0.4rem;
+}
+
+#events .page-header p {
+    margin-bottom: 0.6rem;
+    color: var(--text-light);
+}
+
+/* Layout for filter inside the same container - modern pill style */
+#events .events-filter {
+    margin-top: 0.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    width: 100%;
+}
+
+#events .filter-tabs {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    background: linear-gradient(90deg, rgba(255,255,255,0.6), rgba(255,255,255,0.55));
+    padding: 6px;
+    border-radius: 999px;
+    box-shadow: 0 6px 18px rgba(16,24,40,0.06);
+}
+
+#events .filter-label { font-weight: 700; color: var(--text-dark); margin-left: 0.6rem; font-size:0.92rem }
+
+/* Pill style buttons */
+#events .filter-btn {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    padding: 8px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-weight: 700;
+    color: var(--text-dark);
+    transition: all 220ms ease;
+    font-size: 0.9rem;
+}
+
+#events .filter-btn:hover {
+    transform: translateY(-2px);
+    filter: brightness(0.98);
+}
+
+/* Active state uses the site's primary gradient */
+#events .filter-btn.active {
+    background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+    color: white;
+    box-shadow: 0 10px 30px rgba(255,107,53,0.12);
+}
+
+/* Right side result badge */
+#events .filter-count {
+    margin-left: auto;
+    font-weight: 700;
+    color: var(--text-dark);
+    background: white;
+    padding: 8px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(16,24,40,0.06);
+    font-size: 0.9rem;
+    box-shadow: 0 6px 18px rgba(16,24,40,0.04);
+}
+
+@media (max-width: 720px) {
+    #events .filter-tabs { padding: 6px; gap: 6px; }
+    #events .filter-btn { padding: 6px 10px; font-size: 0.85rem }
+    #events .filter-count { padding: 6px 10px; font-size: 0.85rem }
+}
+
+/* DEBUG: Force upcoming event cards visible (temporary, will remove after verification) */
+#events .events-section.upcoming-events .event-card {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
 }
 
 /* Navigation Right Side */
@@ -1875,6 +2169,12 @@ input[type="tel"] + small {
     }
 }
 
+/* Fix for anchor navigation when header is fixed - prevent content from hiding under header */
+:target { scroll-margin-top: 96px; }
+#events, #about, #programs, #impact, #stories, #donate, #contact { scroll-margin-top: 110px; }
+#events .section-title, #events h1 { scroll-margin-top: 120px; }
+
+
 @media (max-width: 768px) {
     .header-container {
         padding: 1rem;
@@ -2134,3 +2434,92 @@ input[type="tel"] + small {
         font-size: 1.8rem;
     }
 }
+
+/* Event modal and enhancements */
+.event-details-btn { cursor: pointer; }
+.event-modal { display: none; position: fixed; inset: 0; z-index: 2000; align-items: center; justify-content: center; }
+.event-modal[aria-hidden="false"] { display: flex; }
+.event-modal-overlay { position: absolute; inset: 0; background: rgba(10,12,20,0.6); backdrop-filter: blur(3px); }
+.event-modal-panel { position: relative; max-width: 1000px; width: calc(100% - 3rem); margin: 1rem; background: white; border-radius: 12px; box-shadow: 0 20px 50px rgba(2,6,23,0.4); overflow: hidden; z-index: 2; }
+.event-modal-body { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; padding: 1.25rem; align-items: start; }
+.event-modal-image img { width: 100%; height: 100%; object-fit: cover; border-radius: 8px; }
+.event-modal-content { padding: 0.5rem 1rem; }
+.event-modal-meta { color: var(--text-light); font-size: 0.95rem; display:flex; gap:0.75rem; margin-bottom:0.75rem; }
+.event-modal-footer { margin-top: 1rem; display:flex; gap:0.75rem; }
+.modal-close { position: absolute; right: 8px; top: 8px; background: transparent; border: none; font-size: 2rem; line-height: 1; color: var(--text-dark); cursor: pointer; padding: 0.5rem; }
+
+/* Small screens for modal */
+@media (max-width: 720px) {
+    .event-modal-body { grid-template-columns: 1fr; }
+    .event-modal-panel { width: calc(100% - 1rem); }
+}
+
+/* Slight spacing for events grid when modal present */
+.events-section .events-grid { margin-top: 1rem; }
+
+/* Improve visual weight of date badge */
+.event-date { background: linear-gradient(180deg, var(--primary-color), var(--accent-color)); color: white; padding: 10px 12px; box-shadow: 0 6px 18px rgba(0,0,0,0.12); }
+
+/* Modal transition helpers */
+.event-modal { opacity: 0; transition: opacity 240ms ease; }
+.event-modal.open { opacity: 1; }
+
+/* screen-reader-only */
+.sr-only {
+    /* Robust visually-hidden utility for accessibility
+       Keeps content available to assistive tech but removed from layout */
+    position: absolute !important;
+    left: -9999px !important;
+    top: auto !important;
+    width: 1px !important;
+    height: 1px !important;
+    overflow: hidden !important;
+    clip: rect(0 0 0 0) !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    display: block !important;
+}
+
+/* Event badges and tags */
+.event-badge {
+    position: absolute;
+    left: 12px;
+    top: 12px;
+    background: rgba(0,0,0,0.75);
+    color: white;
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.78rem;
+    z-index: 3;
+}
+.event-tags { position: absolute; left: 12px; bottom: 12px; display:flex; gap:0.5rem; z-index:3 }
+.event-tags .tag { background: rgba(255,255,255,0.9); color: var(--text-dark); padding: 4px 8px; border-radius: 12px; font-size:0.78rem; font-weight:600 }
+
+/* Modal action buttons spacing */
+.event-modal-footer .btn { margin-right: 0.5rem; }
+
+/* Small share confirmation tooltip */
+.share-toast { position: fixed; right: 1rem; bottom: 1rem; background: #0f5132; color: white; padding: 0.6rem 0.9rem; border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); display:none; z-index:3000 }
+.share-toast.show { display:block; }
+
+/* Utility: focus outline moved from JS to CSS class */
+.focus-outline {
+    outline: 3px solid rgba(0,168,89,0.24);
+    outline-offset: 3px;
+}
+
+/* Visible filter results badge */
+.filter-count {
+    margin-left: auto;
+    font-weight: 700;
+    color: var(--text-dark);
+    background: rgba(255,255,255,0.9);
+    padding: 6px 10px;
+    border-radius: 999px;
+    border: 1px solid rgba(0,0,0,0.06);
+    font-size: 0.9rem;
+}
+

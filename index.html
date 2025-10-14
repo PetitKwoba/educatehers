@@ -203,6 +203,7 @@
     </header>
 
     <!-- Hero Section -->
+    <main id="main-content">
     <section id="home" class="hero hero-modern" role="banner" aria-label="Hero section showcasing EducateHers Kenya mission">
         <div class="hero-content">
             <div class="hero-text">
@@ -362,77 +363,38 @@
         </div>
     </section>
 
-    <!-- Success Stories Section -->
-    <section id="stories" class="stories" role="main" aria-labelledby="stories-heading">
-        <div class="container">
-            <h2 id="stories-heading">Success Stories</h2>
-            <div class="stories-grid" role="region" aria-label="Success stories from our beneficiaries">
-                <article class="story-card" itemscope itemtype="https://schema.org/Person">
-                    <img src="assets/images/aisha-story.jpg" alt="Aisha in graduation attire, representing success in medical education through EducateHers Kenya support" loading="lazy" itemprop="image">
-                    <div class="story-content">
-                        <h3 itemprop="name">Aisha's Journey to Medicine</h3>
-                        <blockquote itemprop="quote">"I was about to drop out of school when my family couldn't afford the fees. Thanks to EducateHers Kenya, I completed my secondary education and am now studying medicine at the University of Nairobi. I want to return to my community as a doctor."</blockquote>
-                        <div class="story-meta">
-                            <span class="story-location" itemprop="homeLocation">Kibera, Nairobi</span>
-                            <span class="story-year">Class of 2023</span>
-                        </div>
-                    </div>
-                </article>
-                <article class="story-card" itemscope itemtype="https://schema.org/Person">
-                    <img src="assets/images/fatuma-story.jpg" alt="Fatuma working with engineering and STEM materials, showcasing her success in technical education" loading="lazy" itemprop="image">
-                    <div class="story-content">
-                        <h3 itemprop="name">Breaking Barriers in STEM</h3>
-                        <blockquote itemprop="quote">"Growing up in rural Turkana, I never imagined I could pursue engineering. The mentorship program showed me that girls can excel in science and technology. Now I'm studying electrical engineering and building solar solutions for rural communities."</blockquote>
-                        <div class="story-meta">
-                            <span class="story-location" itemprop="homeLocation">Turkana County</span>
-                            <span class="story-year">Class of 2022</span>
-                        </div>
-                    </div>
-                </article>
-                <article class="story-card" itemscope itemtype="https://schema.org/Person">
-                    <img src="assets/images/mary-story.jpg" alt="Mary in a teaching environment, inspiring other girls to pursue their dreams despite challenges" loading="lazy" itemprop="image">
-                    <div class="story-content">
-                        <h3 itemprop="name">From Dropout to Teacher</h3>
-                        <blockquote itemprop="quote">"I had dropped out to help my family, but EducateHers Kenya brought me back to school. Their safe learning spaces program made me feel secure. Now I'm a teacher, inspiring other girls to pursue their dreams despite challenges."</blockquote>
-                        <div class="story-meta">
-                            <span class="story-location" itemprop="homeLocation">Kakamega County</span>
-                            <span class="story-year">Class of 2021</span>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- Events Section (merged from events.html) -->
+    <!-- Events Section (moved) -->
     <section id="events" class="events-page">
         <div class="container">
             <div class="page-header">
                 <h1>Events & Activities</h1>
                 <p>Join us in celebrating achievements and supporting the future of girls' education in Kenya</p>
             </div>
-        </div>
 
-        <!-- Events Filter -->
-        <section class="events-filter">
-            <div class="container">
-                <div class="filter-tabs">
-                    <button class="filter-btn active" data-filter="all">All Events</button>
-                    <button class="filter-btn" data-filter="upcoming">Upcoming</button>
-                    <button class="filter-btn" data-filter="past">Past Events</button>
-                    <button class="filter-btn" data-filter="workshops">Workshops</button>
-                    <button class="filter-btn" data-filter="ceremonies">Ceremonies</button>
+            <!-- Events Filter (moved into same container as header) -->
+            <div class="events-filter" role="region" aria-label="Event filters">
+                <div class="filter-tabs" role="tablist" aria-label="Event categories">
+                    <div class="filter-label">Filter events</div>
+                    <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Events</button>
+                    <button class="filter-btn" data-filter="upcoming" role="tab" aria-selected="false">Upcoming</button>
+                    <button class="filter-btn" data-filter="past" role="tab" aria-selected="false">Past Events</button>
+                    <button class="filter-btn" data-filter="workshops" role="tab" aria-selected="false">Workshops</button>
+                    <button class="filter-btn" data-filter="ceremonies" role="tab" aria-selected="false">Ceremonies</button>
                 </div>
+                <!-- Visible badge + live region for assistive tech -->
+                <div class="filter-count" aria-live="polite" aria-atomic="true">6 results for All Events</div>
+                <div id="events-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
             </div>
-        </section>
 
         <!-- Upcoming Events -->
         <section class="events-section upcoming-events">
             <div class="container">
                 <h2 class="section-title">Upcoming Events</h2>
-                <div class="events-grid">
+                <div class="events-grid" role="list" aria-label="Upcoming events list">
                     <!-- Event 1 -->
-                    <article class="event-card" data-category="upcoming workshops">
+                    <article id="event-1" class="event-card" data-category="upcoming workshops" role="listitem">
+                        <div class="event-badge">Upcoming</div>
+                        <div class="event-tags"><span class="tag">Free</span><span class="tag">Ages 14-18</span></div>
                         <div class="event-image">
                             <img src="assets/images/events/digital-skills-workshop.jpg" alt="Digital Skills Workshop" loading="lazy">
                             <div class="event-date">
@@ -458,12 +420,14 @@
                                     <span>50 participants</span>
                                 </div>
                             </div>
-                            <a href="#register" class="btn btn-primary">Register Now</a>
+                            <button class="btn btn-primary event-details-btn" data-event-id="event-1" aria-controls="event-modal">View Details</button>
                         </div>
                     </article>
 
                     <!-- Event 2 -->
-                    <article class="event-card" data-category="upcoming ceremonies">
+                    <article id="event-2" class="event-card" data-category="upcoming ceremonies" role="listitem">
+                        <div class="event-badge">Featured</div>
+                        <div class="event-tags"><span class="tag">Invite Only</span><span class="tag">Ceremony</span></div>
                         <div class="event-image">
                             <img src="assets/images/events/scholarship-ceremony.jpg" alt="Annual Scholarship Ceremony" loading="lazy">
                             <div class="event-date">
@@ -489,12 +453,14 @@
                                     <span>200+ attendees</span>
                                 </div>
                             </div>
-                            <a href="#rsvp" class="btn btn-primary">RSVP</a>
+                            <button class="btn btn-primary event-details-btn" data-event-id="event-2" aria-controls="event-modal">View Details</button>
                         </div>
                     </article>
 
                     <!-- Event 3 -->
-                    <article class="event-card" data-category="upcoming workshops">
+                    <article id="event-3" class="event-card" data-category="upcoming workshops" role="listitem">
+                        <div class="event-badge">Upcoming</div>
+                        <div class="event-tags"><span class="tag">Application</span><span class="tag">Limited</span></div>
                         <div class="event-image">
                             <img src="assets/images/events/leadership-training.jpg" alt="Girls Leadership Training" loading="lazy">
                             <div class="event-date">
@@ -520,12 +486,34 @@
                                     <span>30 participants</span>
                                 </div>
                             </div>
-                            <a href="#apply" class="btn btn-primary">Apply Now</a>
+                            <button class="btn btn-primary event-details-btn" data-event-id="event-3" aria-controls="event-modal">View Details</button>
                         </div>
                     </article>
                 </div>
             </div>
         </section>
+
+        <!-- Event Detail Modal -->
+        <div id="event-modal" class="event-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="event-modal-title">
+            <div class="event-modal-overlay" data-close="true"></div>
+            <div class="event-modal-panel" role="document">
+                <button class="modal-close" aria-label="Close event details">&times;</button>
+                <div class="event-modal-body">
+                    <div class="event-modal-image"><img alt="Event image" src="" loading="lazy"></div>
+                    <div class="event-modal-content">
+                        <h3 id="event-modal-title">Event Title</h3>
+                        <div class="event-modal-meta"></div>
+                        <p class="event-modal-description"></p>
+                        <div class="event-modal-footer">
+                            <a href="#register" class="btn btn-primary modal-register">Register</a>
+                            <a href="#volunteer" class="btn btn-outline modal-volunteer">Volunteer</a>
+                            <button class="btn btn-outline modal-calendar" aria-label="Add to calendar">Add to Calendar</button>
+                            <button class="btn btn-outline modal-share" aria-label="Share event">Share</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
 
         <!-- Past Events -->
         <section class="events-section past-events">
@@ -563,7 +551,7 @@
                                     <span class="label">Distinction Awards</span>
                                 </div>
                             </div>
-                            <a href="#gallery" class="btn btn-outline">View Gallery</a>
+                            <a href="events.html#gallery" class="btn btn-outline">View Gallery</a>
                         </div>
                     </article>
 
@@ -598,7 +586,7 @@
                                     <span class="label">Awards</span>
                                 </div>
                             </div>
-                            <a href="#results" class="btn btn-outline">View Results</a>
+                            <a href="events.html#results" class="btn btn-outline">View Results</a>
                         </div>
                     </article>
 
@@ -633,7 +621,7 @@
                                     <span class="label">Industries</span>
                                 </div>
                             </div>
-                            <a href="#program" class="btn btn-outline">Learn More</a>
+                            <a href="programs/mentorship.html" class="btn btn-outline">Learn More</a>
                         </div>
                     </article>
                 </div>
@@ -685,33 +673,54 @@
         </section>
     </section>
 
-    <script>
-        // Event filtering functionality for single-page
-        document.addEventListener('DOMContentLoaded', function() {
-            const filterBtns = document.querySelectorAll('#events .filter-btn');
-            const eventCards = document.querySelectorAll('#events .event-card');
+    <!-- Success Stories Section -->
+    <section id="stories" class="stories" role="main" aria-labelledby="stories-heading">
+        <div class="container">
+            <h2 id="stories-heading">Success Stories</h2>
+            <div class="stories-grid" role="region" aria-label="Success stories from our beneficiaries">
+                <article class="story-card" itemscope itemtype="https://schema.org/Person">
+                    <img src="assets/images/aisha-story.jpg" alt="Aisha in graduation attire, representing success in medical education through EducateHers Kenya support" loading="lazy" itemprop="image">
+                    <div class="story-content">
+                        <h3 itemprop="name">Aisha's Journey to Medicine</h3>
+                        <blockquote itemprop="quote">"I was about to drop out of school when my family couldn't afford the fees. Thanks to EducateHers Kenya, I completed my secondary education and am now studying medicine at the University of Nairobi. I want to return to my community as a doctor."</blockquote>
+                        <div class="story-meta">
+                            <span class="story-location" itemprop="homeLocation">Kibera, Nairobi</span>
+                            <span class="story-year">Class of 2023</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="story-card" itemscope itemtype="https://schema.org/Person">
+                    <img src="assets/images/fatuma-story.jpg" alt="Fatuma working with engineering and STEM materials, showcasing her success in technical education" loading="lazy" itemprop="image">
+                    <div class="story-content">
+                        <h3 itemprop="name">Breaking Barriers in STEM</h3>
+                        <blockquote itemprop="quote">"Growing up in rural Turkana, I never imagined I could pursue engineering. The mentorship program showed me that girls can excel in science and technology. Now I'm studying electrical engineering and building solar solutions for rural communities."</blockquote>
+                        <div class="story-meta">
+                            <span class="story-location" itemprop="homeLocation">Turkana County</span>
+                            <span class="story-year">Class of 2022</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="story-card" itemscope itemtype="https://schema.org/Person">
+                    <img src="assets/images/mary-story.jpg" alt="Mary in a teaching environment, inspiring other girls to pursue their dreams despite challenges" loading="lazy" itemprop="image">
+                    <div class="story-content">
+                        <h3 itemprop="name">From Dropout to Teacher</h3>
+                        <blockquote itemprop="quote">"I had dropped out to help my family, but EducateHers Kenya brought me back to school. Their safe learning spaces program made me feel secure. Now I'm a teacher, inspiring other girls to pursue their dreams despite challenges."</blockquote>
+                        <div class="story-meta">
+                            <span class="story-location" itemprop="homeLocation">Kakamega County</span>
+                            <span class="story-year">Class of 2021</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
 
-            if (!filterBtns.length || !eventCards.length) return;
+    <!-- Events Section duplicate removed; events are already included earlier in the page -->
 
-            filterBtns.forEach(btn => {
-                btn.addEventListener('click', function() {
-                    filterBtns.forEach(b => b.classList.remove('active'));
-                    this.classList.add('active');
+    <!-- Share toast (appears when copying share link) -->
+    <div class="share-toast" role="status" aria-live="polite">Link copied to clipboard</div>
 
-                    const filter = this.getAttribute('data-filter');
-
-                    eventCards.forEach(card => {
-                        if (filter === 'all' || (card.getAttribute('data-category') || '').includes(filter)) {
-                            card.style.display = 'block';
-                            card.style.animation = 'fadeIn 0.5s ease-in';
-                        } else {
-                            card.style.display = 'none';
-                        }
-                    });
-                });
-            });
-        });
-    </script>
+    </main>
 
     <!-- Donation Section (merged full donate page) -->
     <section id="donate" class="donation">
@@ -782,7 +791,7 @@
                         <i class="fas fa-phone" aria-hidden="true"></i>
                         <div>
                             <strong>Phone</strong>
-                            <p><a href="tel:+254700000000" itemprop="telephone">+254 700 000 000</a></p>
+                            <p><a href="tel:+254700000000" itemprop="telephone">+254 703 257 597</a></p>
                         </div>
                     </div>
                     <div class="contact-item" itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
@@ -976,6 +985,7 @@
     </footer>
 
     <script src="assets/js/main.js"></script>
+    <script src="assets/js/events.js"></script>
 
     <!-- Payment SDKs & Donation script (loaded for single-page donate section) -->
     <script src="https://js.stripe.com/v3/"></script>
@@ -1050,5 +1060,6 @@
     
     <!-- Modern Interactions Script -->
     <script src="assets/js/modern-interactions.js"></script>
+    <script src="assets/js/contact.js"></script>
 </body>
 </html>

@@ -1533,8 +1533,7 @@ body.menu-open {
     .btn-primary, .btn-secondary {
         padding: 0.8rem 1.5rem;
         font-size: 0.9rem;
-    }
-}
+    };
 
 @media (max-width: 480px) {
     .hero-text h1 {
