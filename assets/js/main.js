@@ -329,16 +329,14 @@ document.addEventListener('DOMContentLoaded', function() {
             document.body.insertBefore(skipLink, document.body.firstChild);
         }
 
-        // Enhance focus indicators
+        // Enhance focus indicators: toggle a class so styles live in CSS
         const focusableElements = document.querySelectorAll('a, button, input, textarea, select');
         focusableElements.forEach(element => {
             element.addEventListener('focus', function() {
-                this.style.outline = '3px solid #00a859';
-                this.style.outlineOffset = '2px';
+                this.classList.add('focus-outline');
             });
             element.addEventListener('blur', function() {
-                this.style.outline = '';
-                this.style.outlineOffset = '';
+                this.classList.remove('focus-outline');
             });
         });
     }
